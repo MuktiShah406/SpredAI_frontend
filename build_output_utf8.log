@@ -1,0 +1,11 @@
+﻿
+> client@0.0.0 build
+> tsc -b && vite build
+
+src/landing-page/sections/CPISection.tsx(1,1): error TS6133: 'motion' is declared but its value is never read.
+src/landing-page/sections/HeroSection.tsx(1,1): error TS6133: 'memo' is declared but its value is never read.
+src/landing-page/sections/HowItWorksSection.tsx(2,17): error TS2305: Module '"lucide-react"' has no exported member 'ScanOpen'.
+src/landing-page/sections/LandingFooter.tsx(1,10): error TS2305: Module '"lucide-react"' has no exported member 'Linkedin'.
+src/landing-page/sections/LandingFooter.tsx(1,20): error TS2305: Module '"lucide-react"' has no exported member 'Twitter'.
+src/landing-page/sections/LandingFooter.tsx(1,29): error TS2305: Module '"lucide-react"' has no exported member 'Youtube'.
+src/landing-page/sections/RolesSection.tsx(2,10): error TS6133: 'MapPin' is declared but its value is never read.

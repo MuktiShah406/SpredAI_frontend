@@ -1,0 +1,64 @@
+﻿[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 2248 modules transformed.
+
+PWA v0.20.5
+mode      generateSW
+precache  11 entries (1719.12 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-8c29f6e4.js
+node.exe : [31mx[39m Build failed in 7.14s
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([31m 
+   x[39m Build failed in 7.14s:String) [], Remot  
+  eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[31merror during build:
+[31m[vite-plugin-pwa:build] [plugin 
+vite-plugin-pwa:build] There was an error during 
+the build:
+  [vite]: Rollup failed to resolve import 
+"prop-types" from "C:/Users/mukti/Desktop/Spred_ML/
+Spred-ML/client/node_modules/react-simple-maps/dist
+/index.es.js".
+This is most likely unintended because it can 
+break your application at runtime.
+If you do want to externalize this module 
+explicitly add it to
+`build.rollupOptions.external`
+Additionally, handling the error in the 'buildEnd' 
+hook caused the following error:
+  [vite]: Rollup failed to resolve import 
+"prop-types" from "C:/Users/mukti/Desktop/Spred_ML/
+Spred-ML/client/node_modules/react-simple-maps/dist
+/index.es.js".
+This is most likely unintended because it can 
+break your application at runtime.
+If you do want to externalize this module 
+explicitly add it to
+`build.rollupOptions.external`[31m
+    at getRollupError (file:///C:/Users/mukti/Deskt
+op/Spred_ML/Spred-ML/client/node_modules/rollup/dis
+t/es/shared/parseAst.js:406:41)
+    at file:///C:/Users/mukti/Desktop/Spred_ML/Spre
+d-ML/client/node_modules/rollup/dist/es/shared/node
+-entry.js:23877:39
+    at async catchUnfinishedHookActions (file:///C:
+/Users/mukti/Desktop/Spred_ML/Spred-ML/client/node_
+modules/rollup/dist/es/shared/node-entry.js:23335:1
+6)
+    at async rollupInternal (file:///C:/Users/mukti
+/Desktop/Spred_ML/Spred-ML/client/node_modules/roll
+up/dist/es/shared/node-entry.js:23860:5)
+    at async build (file:///C:/Users/mukti/Desktop/
+Spred_ML/Spred-ML/client/node_modules/vite/dist/nod
+e/chunks/dep-BK3b2jBa.js:65709:14)
+    at async CAC.<anonymous> (file:///C:/Users/mukt
+i/Desktop/Spred_ML/Spred-ML/client/node_modules/vit
+e/dist/node/cli.js:829:5)[39m

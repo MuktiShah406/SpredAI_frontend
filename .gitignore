@@ -1,0 +1,7 @@
+# Inherits root .gitignore — client-specific overrides below
+
+# Vite cache
+.vite/
+
+# Local test snapshots
+__snapshots__/

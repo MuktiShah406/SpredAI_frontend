@@ -1,0 +1,7 @@
+
+> client@0.0.0 build
+> tsc -b && vite build
+
+src/pages/gsrtc/Dashboard.tsx(1,21): error TS6133: 'useState' is declared but its value is never read.
+src/pages/gsrtc/Dashboard.tsx(3,51): error TS6133: 'PlayCircle' is declared but its value is never read.
+src/pages/police/Scan.tsx(79,35): error TS6133: 'imageFile' is declared but its value is never read.
